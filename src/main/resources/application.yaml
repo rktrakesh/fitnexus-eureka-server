@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: Eureka-Server
+  banner:
+    location: banner.txt
+
+server:
+  port: 8762
+
+eureka:
+  client:
+    register-with-eureka: false
+    fetch-registry: false
+    service-url:
+      defaultZone: http://localhost:${server.port}/eureka/
